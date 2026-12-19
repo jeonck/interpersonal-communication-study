@@ -2,7 +2,7 @@
 
 [*Interpersonal Communication: A Mindful Approach to Relationships*](https://milnepublishing.geneseo.edu/interpersonal-communication-2nd/) (Wrench, Punyanunt-Carter, Thweatt)의 14개 장 구조를 따라, **읽고 끝내지 않고 직접 꺼내 말하며 공부**하도록 만든 한국어·영어 정적 웹앱입니다. 빌드 과정이 없습니다.
 
-**사이트:** https://jeonck.github.io/ic-study/
+**사이트:** https://jeonck.github.io/interpersonal-communication-study/
 
 ## 기능
 
